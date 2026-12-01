@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Downloaded datasets, model checkpoints, and pretrained weights
+data/
+checkpoints/
+weights/
+
+# Local logs and Streamlit secrets
+*.log
+.streamlit/secrets.toml
